@@ -1,0 +1,3 @@
+rootProject.name = 'spring-web-app'
+
+include 'kodilla-spring-web'
